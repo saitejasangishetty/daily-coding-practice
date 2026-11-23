@@ -1,5 +1,6 @@
-public class LengthOfLastWord {
+class LengthOfLastWord {
     public int lengthOfLastWord(String s) {
+
         s = s.trim();
         int count = 0;
         int n = s.length();
